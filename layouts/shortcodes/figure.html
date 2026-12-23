@@ -13,7 +13,7 @@
   {{ if eq $type "full" }}<!-- full -->
     <figure class="fullwidth">
   {{ else }}<!-- normal -->
-    <figure {{ with .Get "class" }}class="{{ . }}"{{ end }}>
+    <figure {{ if or (.Get "class") (.Get "align") }}class="{{ with .Get "class" }}{{ . }} {{ end }}{{ with .Get "align" }}align-{{ . }}{{ end }}"{{ end }}>
   {{ end }}
 {{- end -}}
 

@@ -184,6 +184,17 @@ figure {
     margin: 0 0 1.4em 0;
 }
 
+// align="center" / align="right" on the figure shortcode (normal figures only)
+figure.align-center img {
+    display: block;
+    margin: 0 auto;
+}
+
+figure.align-right img {
+    display: block;
+    margin-left: auto;
+}
+
 figcaption {
     float: right;
     clear: right;
